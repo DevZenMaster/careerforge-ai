@@ -4,17 +4,42 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
-    Users, FileText, Newspaper, Briefcase, Plus, Pencil, Trash2, Search,
-    Sparkles, ChevronRight, X, Loader2, Home, LogOut, Star, Download
+    Users,
+    FileText,
+    Newspaper,
+    Briefcase,
+    Plus,
+    Pencil,
+    Trash2,
+    Search,
+    Sparkles,
+    ChevronRight,
+    X,
+    Loader2,
+    Home,
+    LogOut,
+    Star,
+    Download,
+    LayoutDashboard,
+    FolderKanban,
+    BarChart3,
+    BookOpen,
+    Bell, Settings
 } from 'lucide-react';
 
 // Sidebar Component
 function AdminSidebar({ active }: { active: string }) {
     const items = [
-        { id: 'users', label: 'Users', icon: Users, href: '/admin/users' },
-        { id: 'templates', label: 'Templates', icon: FileText, href: '/admin/templates' },
-        { id: 'blog', label: 'Blog Posts', icon: Newspaper, href: '/admin/blog' },
-        { id: 'careers', label: 'Careers', icon: Briefcase, href: '/admin/careers' },
+
+        { id: 'Overview', label: 'Overview', href: '/admin/overview', icon: LayoutDashboard },
+        { id: 'Users', label: 'Users', href: '/admin/users', icon: Users },
+        { id: 'Resumes', label: 'Resumes',  href: '/admin/resumes', icon: FileText },
+        { id: 'Templates', label: 'Templates', href: '/admin/templates', icon: FolderKanban },
+        { id: 'Analytics', label: 'Analytics', href: '/admin/analytics', icon: BarChart3 },
+        { id: 'Blog', label: 'Blog', href: '/admin/blog', icon: BookOpen },
+        { id: 'Careers', label: 'Careers', href: '/admin/careers', icon: Briefcase },
+        { id: 'Notifications', label: 'Notifications', href: '/admin/notifications', icon: Bell },
+        { id: 'Settings', label: 'Settings', href: '/admin/settings', icon: Settings },
     ];
 
     return (
